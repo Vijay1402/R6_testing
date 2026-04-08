@@ -61,10 +61,6 @@ class _WriteScreenState extends State<WriteScreen> {
       body: Column(
         children: [
           TextField(
-            controller: treeIdController,
-            decoration: const InputDecoration(labelText: "Tree ID"),
-          ),
-          TextField(
             controller: farmerController,
             decoration: const InputDecoration(labelText: "Farmer Name"),
           ),
