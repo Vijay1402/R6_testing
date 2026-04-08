@@ -58,8 +58,7 @@ class _ReadScreenState extends State<ReadScreen> {
       body: Center(
         child: Column(
           children: [
-            ElevatedButton(onPressed: startScan, child: const Text("Start Scan")),
-            ElevatedButton(onPressed: stopScan, child: const Text("Stop Scan")),
+            ElevatedButton(onPressed: startScan, child: const Text("Start Scan"))
           ],
         ),
       ),
